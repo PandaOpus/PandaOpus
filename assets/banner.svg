@@ -15,10 +15,11 @@
               <linearGradient id="linear" x1="0%" y1="0%" x2="100%" y2="0%">
                 <stop offset="0%" stop-color="#D9961A" stop-opacity="0.85"/><stop offset="100%" stop-color="#D9961A" stop-opacity="0.45"/>
               </linearGradient>
+              <clipPath id="card"><rect width="854" height="200" rx="14"/></clipPath>
             </defs>
         
       <rect width="854" height="200" rx="14" fill="#F7F3EA"/>
-      <g transform="translate(427, 100) scale(1, 1) translate(-427, -100)">
+      <g clip-path="url(#card)"><g transform="translate(427, 100) scale(1, 1) translate(-427, -100)">
         <path d="" fill="url(#linear)" opacity="1" >
           <animate
               attributeName="d"
@@ -43,7 +44,7 @@
             values="M0 0L 0 135Q 213.5 180 427 150T 854 160L 854 0 Z;M0 0L 0 150Q 213.5 120 427 120T 854 140L 854 0 Z;M0 0L 0 145Q 213.5 125 427 150T 854 165L 854 0 Z;M0 0L 0 135Q 213.5 180 427 150T 854 160L 854 0 Z">
           </animate>
         </path>
-      </g>
+      </g></g>
          <text text-anchor="middle" dominant-baseline="middle" x="50%" y="38%" class="text" style="fill:#1A1A1A;" stroke="#none" stroke-width="1" >PandaOpus</text>
         <text text-anchor="middle" dominant-baseline="middle" x="50%" y="60%" class="desc" style="fill:#4A4A4A;">Practical solutions to everyday problems, free for everyone</text>
       </svg>
