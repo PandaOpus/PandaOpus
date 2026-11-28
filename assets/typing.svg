@@ -21,7 +21,7 @@
                     dur='6400ms' fill='remove'
                     values='m0,20 h0 ; m0,20 h640 ; m0,20 h640 ; m0,20 h0' keyTimes='0;0.625;0.84375;1' />
                     </path>
-    <text font-family='"Fira Code", monospace' fill='#4C8BF0' font-size='20'
+    <text font-family='"Fira Code", monospace' fill='#8A8A8A' font-size='20'
         dominant-baseline='middle'
         x='50%' text-anchor='middle'
         letter-spacing='normal'>
@@ -35,7 +35,7 @@
                     dur='6400ms' fill='remove'
                     values='m0,20 h0 ; m0,20 h640 ; m0,20 h640 ; m0,20 h0' keyTimes='0;0.625;0.84375;1' />
                     </path>
-    <text font-family='"Fira Code", monospace' fill='#4C8BF0' font-size='20'
+    <text font-family='"Fira Code", monospace' fill='#8A8A8A' font-size='20'
         dominant-baseline='middle'
         x='50%' text-anchor='middle'
         letter-spacing='normal'>
@@ -49,7 +49,7 @@
                     dur='6400ms' fill='remove'
                     values='m0,20 h0 ; m0,20 h640 ; m0,20 h640 ; m0,20 h0' keyTimes='0;0.625;0.84375;1' />
                     </path>
-    <text font-family='"Fira Code", monospace' fill='#4C8BF0' font-size='20'
+    <text font-family='"Fira Code", monospace' fill='#8A8A8A' font-size='20'
         dominant-baseline='middle'
         x='50%' text-anchor='middle'
         letter-spacing='normal'>
