@@ -1,4 +1,4 @@
-<img width="100%" src="assets/banner.svg" alt="PandaOpus: the chores you keep repeating, turned into one command" />
+<img width="100%" src="assets/banner.svg" alt="PandaOpus: practical solutions to everyday problems, free for everyone" />
 
 <p align="center">
   <img src="assets/typing.svg" alt="Independent developer · AI enthusiast. Fixing the chores you keep repeating. Readable · Tested · Free to use" />
